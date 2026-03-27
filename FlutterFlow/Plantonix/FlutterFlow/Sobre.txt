@@ -1,0 +1,32 @@
+- Conta no gmail:
+  novo email: fhenrique.rodrigues.veiga@gmail.com
+  senha: Senha@3762001
+
+- Conta no FlutterFlow (inicialmente o login estava por este email)
+  usuário: fhenrique.rodrigues.veiga@gmail.com
+  senha: Senha@3762001
+
+- Posteriormente, o login no flutterflow passou a ser com este usuário:
+
+usuario: plantonixplantao@gmail.com
+senha: Senha@3762001 (mesma senha para logar no email)
+
+
+1.Email tem @ ?
+  nao: show msg
+  sim: 2. crm com tamanho > q  zero ?
+   nao: show msg
+   sim: 3. CPF validado?
+     nao: show msg
+     sim:senha maior que 5 digitos?
+	nao: show msg
+	sim: senha e confirmacao sao iguais?
+	  nao: show msg
+	  sim: Cria a conta do usuário AUTH, criou?
+	    nao: show msg usuário já existe
+	    sim: chama a API do CFM, sucesso no retorno ?
+		 situacao = Regular?
+		 nao: show msg CRM não está em situação Regular
+		 sim: atribui o nome e a especiadlidade nos campos txt
+		      show msg Usuário cadastrado
+	

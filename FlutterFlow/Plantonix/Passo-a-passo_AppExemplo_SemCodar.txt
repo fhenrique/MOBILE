@@ -1,0 +1,92 @@
+Passo a passo para o aplicativo que o Renado do Sem Codar mostrou: https://www.youtube.com/watch?v=P-AFAfFWams
+
+1. Criar conta gratuita no FlutterFlow
+    - https://link.semcodar.com.br/ff - Link de Afiliado do Renato Asse
+
+2. Acessar projeto pronto
+    - Clique no Link da descrição
+    - Clique em CLONE PROJECT
+    - Agora você já tem a sua cópia exata do projeto pra usar
+
+3. Configurar o Firebase
+    - Acesse firebase.google.com
+        - Criar sua conta gratuita com as credenciais do Google
+        - Ir para o console
+        - Crie um novo projeto
+        - Escolha um nome para o projeto
+        - Desative o Google Analytics
+    - Criar o banco de dados
+        - Criação - Firestore Database
+        - Criar banco de dados
+        - Iniciar no modo teste
+        - Escolha um servidor mais próximo de você
+        - Ativar
+    - Conceder permissões ao FlutterFlow para que ele acesse o seu banco de dados do Firebase
+        - ainda no firebase, ao lado do nome visao do pojetto, clica na Engrenagenzinha do lado
+        - Usuários e Permissões
+        - Adicionar membro: firebase@flutterflow.io (Editor)
+	--- Concluir - Adicionar Membro
+        - Configurações avançadas de permissões
+	- seleciona o usuário firebase@fluttterflow.io
+        - clica no lapisinho (hint: editar principal)
+        - Adicionar outro papel
+            - Administrador do cloud functions
+            - Usuário da conta de serviço
+        - Salvar
+    - Ativar autenticação do Firebase
+        - Criação - Authentication
+        - Vamos começar
+        - Email/senha - ativar - salvar
+    - Pegue seu ID do projeto Firebase
+        - Engrenagem - configurações do projeto- ID do projeto
+        - Copie a ID do projeto
+    - No FlutterFlow, configure o Firebase
+        - Settings - Firebase - Cole o código do projeto, Connect
+        - Auto generate config files - Config files
+        - App Settings > Authentication > Enable authentication
+
+4. Vamos configurar a autenticação de usuários (criação de conta, login, logout)
+    - Botão Criar Conta
+        - Criar Ação
+        - Authentication → Create Account
+        - Definir/puxar os campos de email, senha e confirmação de senha
+        - Teste para ver se está funcionando
+    - Botão Logout
+        - Ação - Authentication - Logout
+    - Botão Entrar
+        - Ação - Authentication - Log in
+        - Puxamos o campo "email" e o campo "senha"
+
+5. CRUD (Criar Documento) 
+OBS: a criação de tabelas é feita pelo flutterflow: Guia Connect > Firestore > Crate collection (aí dá o nome da tabela, collectio né tabela)
+
+    - Criar o nosso banco de dados no FlutterFlow
+        - Crie uma coleção "produtos"
+        - Crie um campo "produto" do tipo String
+        - Crie um campo "comprado" do tipo Boolean
+    - Botão "Criar Produto" (dentro da tela criarProduto)
+        - Ação - Firestore - Create Document
+        - Adicionamos o campo "produto" e puxamos o Widget State (valor) do Textfield "Nome do Produto"
+        - Adicionamos o campo "comprado" e deixamos "false", pra já nascer com comprado = falso
+        - Ação "Dimiss custom dialog" para fechar o popup
+
+6. Ler / visualizar os produtos
+    - Selecione o "listviewNaoComprados"
+        - Add Backend Query - Query Collection - selecione a coleção "produtos"
+        - No texto "produto" dentro da célula, clique no íconezinho laranja acima do nome - produtos document - produto
+        - Filtrar somente os produtos comprados
+        - Edit backend query - Filter - Incluímos um filtro para só trazer os documentos / itens cujo "comprado" = false.
+    - Mostrar no "listviewComprados" somente os produtos já comprados (comprado = true).
+        - Add Backend query - list of produtos - filtro "comprado" = true.
+    - Clique no nome do produto, íconezinho laranja, produtos document - produto.
+
+7. Modificar os produtos
+    - Clicar na bolinha ao lado do produto
+    - Ações - update document - product document - reference - campo "comprado" = false (se for na list de comprados)
+    - Se for na lista de não comprados ainda, mude para "true"
+
+8. Publicar nosso aplicativo para que as pessoas possam acessar
+    - Settings - Platforms - Habilitamos o WEB
+    - Web publishing - Definimos uma URL pro nosso aplicativo web - clicamos em Publish
+    - Aguarde 5 minutos
+    - E pronto :)

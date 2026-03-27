@@ -1,0 +1,30 @@
+Pauta da reuinão 1 sobre as regras do app
+
+1. Mostrar status atual do projeto;
+
+2. Debater sobre o preparo do plano do marketing digital;
+
+3. Debater sobre o plano free da plataforma de desenvolvimento;
+	3.1 Limitação atingida para criação de funções de API (2)
+	3.2 Contorno realizado devido a esta limitação
+
+4. Debater sobre as vantagens do plano pago da plataforma de desenvolvimento
+	4.1 Número ilimitado de funções de APIs;
+	4.2 Número ilimitado de agentes de IA;
+	4.3 Número ilimitado para criação de usários no app;
+	4.4 Número ilimitado de autenticações simultaneas;
+	4.5 Banco de dados auto-escalável;
+	4.6 Monitoramento GPS;
+	4.7 Aumento da largura de tráfego;
+		velocidade das respostas das transações;
+		velocidade da troca de mensagens;
+	4.8 Envio de email automático
+	4.9 Simplificação da publicação na App Store e Google Play Store;
+
+5. contrato ao fim (*termo)
+
+
+implementacao: (*)
+- o medico que criou a vaga já incluir outro médico como plantonista.
+
+

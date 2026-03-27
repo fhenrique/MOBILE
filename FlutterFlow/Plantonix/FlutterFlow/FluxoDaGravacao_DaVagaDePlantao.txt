@@ -1,0 +1,37 @@
+1 - Já existe conta com este email?
+
+2- Selecionou a data do plantão?
+  tamanhoMaiorQueZero -> varDataPlantao
+3- Informou a cidade?
+  tamanhoMaiorQueZero -> varCidadeSelecionada
+4- Informou unidade?
+  tamanhoMaiorQueZero -> txtUnidade
+5- Informou endereço da unidade?
+  tamanhoMaiorQuezero -> txtUnidadeEndereco
+6- Informou as horas de plantão?
+  singleCondition: varHorasPlantaoSelecionadaBool, equal: True
+7- Informou a hora de inicio?
+  singleCondition: varHoraInicioSelecionadaBool, equal: True
+8- Valor maior que zero?
+  singleCondition: varValorTransacao Greater than 0
+9- Informou a forma de pagamento?
+	  tamanhoMaiorQueZero -> varFormaPagtoSelecionadaStr
+9- Confirma a criação da vaga?
+  Confirmation dialog response
+  no TRUE:
+  10 - Backend Call (Create document)
+		10.1 Transacao_DataHora: Firestore Server timestamp
+		10.2 Usuario_Email: varEmail
+		10.3 usuario_Nome: varNome
+		10.4 Plantao_Data: varDataPlantao
+		10.5 Plantao_Valor: varValorTransacao
+		10.6 Plantao_Cidade: varCidadeSelecionada
+		10.7 Plantao_Unidade: txtUnidade
+		10.8 Unidade_Endereco: varEnderecoUnidadeMedica
+		10.9 Plantao_Qtdhoras: converteParaInteiro(cboHoras)
+		10.10 Plantao_Horainicio: varPlantaoHorarioInicialString
+		10.11 Plantao_Uf: cboUf
+		10.12 Plantao_Formapgto: cboFormaPagto
+	10.12 Plantao_Status: Specific Value -> Disponível
+  11 - Alert dialog (sucesso vaga criada)
+  12 - Dismiss

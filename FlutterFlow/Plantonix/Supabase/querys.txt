@@ -1,0 +1,91 @@
+Select * from cadastro;
+Select * from transacao;
+select * from interessados;
+
+
+---vw_interessados
+CREATE VIEW public.vw_interessados
+    with (security_invoker=on)
+    AS
+Select id_transacao,cadastro_nome,cadastro_crm,cadastro_uf,cadastro_email,cadastro_imagemurl,cadastro_especialidade
+From interessados
+Join cadastro on cadastro.cadastro_email = interessados.interessado_email;
+
+Select * from vw_interessados;
+
+---vw_transacoes
+CREATE VIEW public.vw_transacoes
+    with (security_invoker=on)
+AS
+Select transacao.*, interessados."interessado_email"
+From transacao
+JOIN interessados on UUID(interessados.id_transacao) = uuid(transacao.id);
+
+Select * from vw_transacoes;
+
+---vw_rating
+CREATE VIEW public.vw_rating
+    with (security_invoker=on)
+As
+SELECT sum(avaliacoes.nota) / count(*) AS media,
+  avaliacoes.medico_email
+  FROM avaliacoes
+GROUP BY avaliacoes.medico_email;
+
+
+---vw_vagas
+CREATE VIEW public.vw_vagas
+    with (security_invoker=on)
+    AS
+select "Transacao_datahora", "UsuarioCriador_Email", "UsuarioCriador_Nome", "UsuarioCriador_Crm", "Plantao_Data", "Plantao_Uf", "Plantao_Cidade", "Plantao_Unidade", "Unidade_Endereco", "Plantao_Qtdhoras", "Plantao_Horainicio", "Plantao_Valor", "Plantao_Formapgto", "Plantao_Status", "Plantao_Situacao", "Substituto_Email", interessado_email, status, transacao.id as transacaoID
+from transacao 
+left outer join interessados ON uuid(interessados.id_transacao) = uuid(transacao.id)
+where transacao."Plantao_Uf" = 'PE'
+And transacao."Substituto_Email" is null
+
+---vw_meinteressei
+CREATE VIEW public.vw_meinteressei
+    with (security_invoker=on)
+    AS
+select a.id_transacao
+, a.interessado_email
+, a.created_at as dt_interesse
+, a. status as status_interesse
+, b."UsuarioCriador_Nome"
+, b."UsuarioCriador_Crm"
+, b."Plantao_Data"
+, b."Plantao_Horainicio"
+, b."Plantao_Uf"
+, b."Plantao_Cidade"
+, b."Plantao_Unidade"
+, b."Unidade_Endereco"
+, b."Plantao_Qtdhoras"
+, b."Plantao_Valor"
+, b."Plantao_Formapgto"
+, b."Plantao_Status"
+, b."Plantao_Situacao"
+from interessados a
+join transacao b on uuid(b.id) = uuid(a.id_transacao)
+
+
+
+------public.vw_ufscadastradas1 (pega os dados e quebra por uf)	
+CREATE VIEW public.vw_ufscadastradas1
+    with (security_invoker=on)
+    AS
+Select distinct(cadastro_uf), cadastro_email, unnest(ARRAY[string_to_array(cadastro_outrasinscricoes, ',')]) AS estados
+from cadastro
+
+------public.vw_ufscadastradas2 (monta a partir da ufscadastradas1 para trazer somente Regular)
+CREATE VIEW public.vw_ufscadastradas2
+    with (security_invoker=on)
+    AS
+Select distinct(cadastro_uf), cadastro_email
+from  public.vw_ufscadastradas1
+where estados like '%Regular%'
+and cadastro_email is not null
+union
+Select trim(substring(estados,  1 , 3)), cadastro_email
+from  public.vw_ufscadastradas1
+where estados like '%Regular%'
+and cadastro_email is not null

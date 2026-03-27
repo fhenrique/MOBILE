@@ -1,0 +1,10 @@
+cadastro_id
+criado_em
+cadastro_email
+cadastro_crm
+cadastro_uf
+cadastro_nome
+cadastro_especialidade
+cadastro_cpf
+cadastro_fotourl
+cadastro_outrasinscricoes

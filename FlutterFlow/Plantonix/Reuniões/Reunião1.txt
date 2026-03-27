@@ -1,0 +1,29 @@
+Pauta da reuinão 1 sobre as regras do app
+
+Pauta:
+1. Responsabilidade do aplicativo sobre a ciência do gestor(a) da alteração na escala de plantões;
+2. Momentos necessários para a consulta do CRM;
+    2.1 na hora do cadastro do médico
+    (posteriormente com o uso do certificado digital, não será mais necessário o uso da API para consulta de CRM)
+
+3. Identidade do aplicativo;
+
+- Perguntas:
+1. Qual a quantidade média que um médico oferece seu plantão em 1 mês?
+   médico concursado
+   plantonista fixo
+   +- 1 a 2 plantões trocados por mês
+
+2. Pode acontecer de a mesma pessoa gestora da escala de plantão do hospital x, também seja gestora da escala de plantões do hospital y ?
+sim
+
+3. É possível que a gestão da escala do hospital seja feita por uma empresa terceirizada? Ou seja, o gestor pode se cadastar com CNPJ?
+SIM
+
+4. Pode acontecer da pessoa gestora pela escala do plantão, solicitar uma troca de plantão sem o plantonista ter conhecimento?
+   Ex. O plantão do dia x na unidade y é de Pedro, a gestora da escala coloca Murilo no lugar e não avisa a Pedro
+   não
+
+ideias surgidas na reuniao: 
+uso do cetificado digital que está configurado no celular
+o hospital que fechar com a gente, daremos o certificado digital para o gestor

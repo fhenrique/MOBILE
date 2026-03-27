@@ -1,0 +1,17 @@
+1. Consulta a tabela cadastro, filtrando por email, traz o count
+2. atualiza a variavel varContaExisteInt, coloca nela o count do passo 1
+3. conditional action, valida de varContaExisteINT > 0
+   false: shomsg(Conta inexistente), não há cadastro para o email x
+   true:a) faz login (Auth login)
+	b) Busca dados no cadastro, filtrando email, single document
+	c) Update app state para atualizar as variaveis:
+	varUsuarioLogadoEmail
+	varUsuarioLogadoNome
+	varUsuarioLogadoUf
+	varUsuarioLogadoEspecialidade
+	varUsuarioLogadoOutrasInscricoes
+	varUsuarioLogadoCrm
+		
+	
+	
+

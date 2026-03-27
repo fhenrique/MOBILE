@@ -1,0 +1,5 @@
+
+
+
+DADOS DO PLANTONIX:
+	ID do projeto Firebase: plantonix-fa043

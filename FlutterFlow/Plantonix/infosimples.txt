@@ -1,0 +1,9 @@
+- infosimples: 
+
+- cadastro email original: fabio.veiga@live.com (Senha@3762)
+token: YBiB7keD1WQsl-8NhDTbsoAHc5wCASoIX7ujBuJe
+
+- cadastro com email alternativo 1: bbkassia@hotmail.com (Kassia090781@)
+token: gMnyEVPpu1wbA83MBK8drfp47JBW0n5FjDaKq4VR
+
+- cadastro com email alternativo 2: bm.rodriguesalves@gmail.com (Beatriz$140508)

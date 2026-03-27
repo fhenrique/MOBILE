@@ -1,0 +1,6 @@
+- tabela transacao
+Disponível (#009223)
+Aguardando (#FF7C00)
+Preenchida (#233EF4)
+Concluída (#F60000)
+

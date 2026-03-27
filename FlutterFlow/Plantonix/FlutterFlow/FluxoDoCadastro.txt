@@ -1,0 +1,4 @@
+- Fluxo do cadastro. após validar o email:
+
+
+

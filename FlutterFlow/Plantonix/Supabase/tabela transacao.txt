@@ -1,0 +1,25 @@
+	Transacao_DataHora: datetime
+	UsuarioCriador_Email
+	UsuarioCriador_Nome
+	UsuarioCriador_Crm
+	Plantao_Data
+	Plantao_Uf
+	Plantao_Cidade
+	Plantao_Unidade
+	Unidade_Endereco
+	Plantao_Qtdhoras
+	Plantao_Horainicio
+	Plantao_Valor
+	Plantao_Formapgto
+	Plantao_Status
+	Plantao_Situacao: Color
+	Substituto_Email
+	Substituto_Nome
+
+
+
+
+
+
+
+

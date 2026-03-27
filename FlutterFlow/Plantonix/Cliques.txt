@@ -1,0 +1,25 @@
+- Clique no botão ME INTERESSA:
+	1. Verifica conexão com internet: OK
+	
+	2. 	Tem internet? 
+			Tabela interessados: Inserir 1 registro contendo:
+			id da transacao
+			id do interessado
+			status (ATIVO)
+		
+		Nao tem internet:
+			Mostra msg e sai
+		
+	3. Tabela transacao: 
+		3.1 Fazer consulta na tabela para saber se ja existe alguem interessado. (Plantao_status = 'Aguardando')
+		Se nao tiver, faz este update: 
+		Update transacao 
+		set Plantao_status = 'Aguardando', Plantao_situacao = '#FF7C00'
+		Where id = varIdTransacao
+
+- Clique no botão "Encerrar conta", fluxo:
+	1. Testa se tem conexão com internet: ok
+	2. Pede confirmação: ok
+	3. Deleta da autenticação do firebase: 
+	4. Deleta da tabela cadastro
+	5. Deleta a foto do bucket

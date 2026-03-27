@@ -1,0 +1,17 @@
+- verde
+Status: Disponível
+Código: #009223
+
+- laranja
+Status: Aguardando
+Código: #FF7C00
+
+-azul
+Status: Preenchida
+Código: #233EF4
+
+- vermelho
+Status: Concluída
+Código: #F60000
+
+

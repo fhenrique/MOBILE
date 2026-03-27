@@ -1,0 +1,5 @@
+Pauta da reuinão 1 sobre as regras do app
+
+1. Falar sobre a validação por email
+2. Falar sobre o esqueci a senha
+3. Falar sobre o cadastro de vaga (add os campos UF e endereço da unidade)

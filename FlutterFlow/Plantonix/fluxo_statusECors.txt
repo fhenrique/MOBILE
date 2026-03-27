@@ -1,0 +1,24 @@
+fluxo dos status/cores:
+
+- Criou a vaga;
+	É setado automaticamente o campo status para Disponível
+	É setado automaticamente o campo situacao para #009223
+	
+- Alguém se interessou na vaga criada (fazer isso só p/ a primeira pessoa que se interessar)
+	(clique no botao ME INTERRESA)
+	Seta o campo status para Aguardando
+	Seta o campo situacao para #FF7C00
+	processo:
+		1. Inserir 1 registro na tabela interessados, contendo:
+			id da transacao
+			id do interessado
+			status (ATIVO)
+
+	
+- Quem criou a vaga selecionou o interessado e confirmou
+	Seta o campo status para Preenchida
+	Seta o campo situacao para #233EF4
+	
+- Acabou o tempo do plantão:
+	Seta o campo status para Concluída
+	Seta o campo situacao para #233EF4

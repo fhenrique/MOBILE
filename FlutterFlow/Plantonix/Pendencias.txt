@@ -1,0 +1,15 @@
+1. Na tela de ofertas, depois que clicar em 'me interessa' 1 vez, não é para contiuar
+mostrando a vaga nas ofertas, pois ele já se interessou uma vez.
+ao inves disso, lá na tela "vagas que me interessei", quando clicar na vaga dar a opção
+CANCELAR (desde que a vaga ainda não esteja confirmada)
+
+
+
+
+
+
+
+
+1. Termos de uso no inicio do cadastro
+2. termo de serviço ao fim
+3. O medico que criou a vaga já incluir outro médico como plantonista.

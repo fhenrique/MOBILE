@@ -1,0 +1,17 @@
+stripe -> gateway de pagamento no FlutterFlow
+infosimples: api do CFM
+
+Campo status:
+	Disponível
+	Aguardando
+	Confirmado
+	Concluído
+
+Campo Situacao:
+	Verde: #009223 (Disponível)
+	Amarelo: #FFFE00 (Aguardando)
+	Azul: #0015FF (Confirmado)
+	Vermelho: #FF0000 (Concluído)
+
+- Pendencias para o plano pago do flutterflow:
+1. Fazer o deploy das referencias de delete de conta do usuário, Firestore -> Delete user references
